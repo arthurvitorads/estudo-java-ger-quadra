@@ -1,3 +1,5 @@
+package model;
+
 public class Cliente implements IPrint {
     private String nome;
     private String telefone;

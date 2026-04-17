@@ -1,4 +1,9 @@
+package controller;
+
 import java.time.LocalDate;
+import model.Cliente;
+import model.Horario;
+import model.Aluguel;
 
 public class SistemaQuadra {
     private Cliente[] clientes;

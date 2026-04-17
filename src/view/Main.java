@@ -1,5 +1,11 @@
+package view;
+
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
+import model.Cliente;
+import model.Horario;
+import model.Aluguel;
+import controller.SistemaQuadra;
 
 public class Main {
     public static void main(String[] args) {

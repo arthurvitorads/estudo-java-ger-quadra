@@ -1,3 +1,5 @@
+package model;
+
 public class Horario implements IPrint {
     private String descricao;
     private double valorPorHora;
